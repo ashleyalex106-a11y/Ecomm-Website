@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!--NAVBAR-->
+<div id="navbar"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Welcome to Ch-Cartel</h1>
+    <p>Discover trending products at the best price</p>
+    <a href="product.html" class="hero-btn">Shop now</a>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <h2 class="section-title">Featured Products</h2>
+
+ <div class="filters">
+  <input
+    type="text"
+    id="searchInput"
+    placeholder="Search products..."
+  />
+
+  <select id="sortSelect" >
+    <option value="">Sort By</option>
+    <option value="az">Name A → Z</option>
+    <option value="za">Name Z → A</option>
+    <option value="priceLow">Price Low → High</option>
+    <option value="priceHigh">Price High → Low</option>
+  </select>
+
+  <input
+    type="number"
+    id="minPrice"
+    placeholder="Min Price"
+  />
+
+  <input
+    type="number"
+    id="maxPrice"
+    placeholder="Max Price"
+  />
+
+  <button onclick="applyFilters()">Search</button>
+</div>
+
+
+  <div class="container">
+    <div id="products"></div>
+  </div>
+
+  <!-- CONTACT US -->
+<section class="contact">
+  <div class="contact-container">
+    <h2>Contact Us</h2>
+    <p>We’re here to help. Reach us anytime.</p>
+
+    <div class="contact-info">
+      <div>
+        <h4>Email</h4>
+        <p>support@chcartel.com</p>
+      </div>
+
+      <div>
+        <h4>Phone</h4>
+        <p>+91-9876543210</p>
+      </div>
+
+      <div>
+        <h4>Address</h4>
+        <p>Chennai, Tamil Nadu, India</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+  <footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-section">
+      <h3>Ch-Cartel</h3>
+      <p>Your one-stop shop for trending products.</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+      <a href="cart.html">Cart</a>
+    </div>
+
+  </div>
+  </footer>
+
+<script src="script.js?v=2"></script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <div class="admin-wrapper">
+    <h1 class="admin-title">Admin Panel</h1>
+
+    <div class="admin-box">
+      <h3>Add Product</h3>
+      <input id="title" placeholder="Title">
+      <input id="price" type="number" placeholder="Price">
+      <input id="image" placeholder="Image URL">
+      <input id="description" placeholder="Description">
+      <button onclick="addProduct()">Add</button>
+    </div>
+
+    <div class="admin-box">
+      <h3>Products</h3>
+      <div id="productList"></div>
+    </div>
+
+    <div class="admin-box">
+      <h3>Users</h3>
+      <div id="userList"></div>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
